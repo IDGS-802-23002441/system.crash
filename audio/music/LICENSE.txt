@@ -1,0 +1,8 @@
+Música original del proyecto: world1.ogg (síntesis propia).
+Pistas CC0 1.0 Universal (dominio público) de OpenGameArt:
+- menu.ogg: "Menu Loop" — https://opengameart.org/content/menu-loop
+- world2.ogg: "Insistent" — https://opengameart.org/content/insistent-background-loop
+- world3.ogg: "Dark Ambience Loop" by Iwan Gabovitch — https://opengameart.org/content/dark-ambience-loop
+- boss.ogg: "Determined Pursuit" — https://opengameart.org/content/determined-pursuit-epic-orchestra-loop
+No se requiere atribución; se incluye por cortesía.
+- world1.ogg: "Cyber Runner Music" — CC0 — https://opengameart.org/content/cyber-runner-music

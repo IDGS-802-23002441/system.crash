@@ -1,0 +1,5 @@
+Ambient loops: "30 CC0 SFX Loops" by rubberduck (OpenGameArt).
+License: CC0 1.0 Universal (public domain).
+Source: https://opengameart.org/content/30-cc0-sfx-loops
+Files used: machine_01, machine_06, machine_08, ambient_01,
+ambient_03, pump_01, water_flowing, noise_02, weird_02.

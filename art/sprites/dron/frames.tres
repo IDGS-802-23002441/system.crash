@@ -1,0 +1,19 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://art/sprites/dron/idle_01.png" id="r1"]
+[ext_resource type="Texture2D" path="res://art/sprites/dron/idle_02.png" id="r2"]
+[ext_resource type="Texture2D" path="res://art/sprites/dron/idle_03.png" id="r3"]
+[ext_resource type="Texture2D" path="res://art/sprites/dron/idle_04.png" id="r4"]
+
+[resource]
+animations = [{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("r1")},
+{"duration": 1.0, "texture": ExtResource("r2")},
+{"duration": 1.0, "texture": ExtResource("r3")},
+{"duration": 1.0, "texture": ExtResource("r4")},
+],
+"loop": true,
+"name": &"idle",
+"speed": 9.0
+}]

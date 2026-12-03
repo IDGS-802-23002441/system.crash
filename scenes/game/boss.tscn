@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/game/boss.gd" id="1_boss"]
+[ext_resource type="SpriteFrames" path="res://art/sprites/boss/frames.tres" id="2_frames"]
+
+[sub_resource type="CircleShape2D" id="boss_shape"]
+radius = 62.0
+
+[node name="Boss" type="Area2D"]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_boss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("boss_shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = ExtResource("2_frames")
+animation = &"idle"
+autoplay = "idle"

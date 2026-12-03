@@ -1,0 +1,342 @@
+[gd_resource type="SpriteFrames" load_steps=53 format=3]
+
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/idle/frame_01.png" id="r1"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/idle/frame_02.png" id="r2"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/crouch_idle/frame_01.png" id="r3"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/crouch_idle/frame_02.png" id="r4"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/crouch_idle/frame_03.png" id="r5"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/crouch_idle/frame_04.png" id="r6"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_01.png" id="r7"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_02.png" id="r8"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_03.png" id="r9"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_04.png" id="r10"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_05.png" id="r11"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_06.png" id="r12"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_07.png" id="r13"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run/frame_08.png" id="r14"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_01.png" id="r15"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_02.png" id="r16"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_03.png" id="r17"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_04.png" id="r18"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_05.png" id="r19"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_06.png" id="r20"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_07.png" id="r21"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/jump/frame_08.png" id="r22"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot_crouch_diag/frame_01.png" id="r23"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot_crouch_diag/frame_02.png" id="r24"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot_crouch_diag/frame_03.png" id="r25"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot_crouch_diag/frame_04.png" id="r26"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_01.png" id="r27"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_02.png" id="r28"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_03.png" id="r29"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_04.png" id="r30"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_05.png" id="r31"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_06.png" id="r32"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_07.png" id="r33"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/death/frame_08.png" id="r34"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot/frame_01.png" id="r35"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot/frame_02.png" id="r36"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/shoot/frame_03.png" id="r37"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_01.png" id="r38"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_02.png" id="r39"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_03.png" id="r40"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_04.png" id="r41"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_05.png" id="r42"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_06.png" id="r43"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_07.png" id="r44"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/run_shoot/frame_08.png" id="r45"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/dash/frame_01.png" id="r46"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/dash/frame_02.png" id="r47"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/dash/frame_03.png" id="r48"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/wall_slide/frame_01.png" id="r49"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/wall_slide/frame_02.png" id="r50"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/wall_jump/frame_01.png" id="r51"]
+[ext_resource type="Texture2D" path="res://art/player_clean/variants/daemon/wall_jump/frame_02.png" id="r52"]
+
+[resource]
+animations = [
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}
+],
+"loop": true,
+"name": &"idle",
+"speed": 2.5
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r6")
+}
+],
+"loop": true,
+"name": &"crouch_idle",
+"speed": 6.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r8")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r9")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r10")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r11")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r12")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r13")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r14")
+}
+],
+"loop": true,
+"name": &"run",
+"speed": 14.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r15")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r16")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r17")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r18")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r19")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r20")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r21")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r22")
+}
+],
+"loop": true,
+"name": &"jump",
+"speed": 10.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r23")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r24")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r25")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r26")
+}
+],
+"loop": true,
+"name": &"shoot_crouch_diag",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r27")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r28")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r29")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r30")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r31")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r32")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r33")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r34")
+}
+],
+"loop": false,
+"name": &"death",
+"speed": 8.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r35")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r36")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r37")
+}
+],
+"loop": true,
+"name": &"shoot",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r38")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r39")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r40")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r41")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r42")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r43")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r44")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r45")
+}
+],
+"loop": true,
+"name": &"run_shoot",
+"speed": 14.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r46")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r47")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r48")
+}
+],
+"loop": true,
+"name": &"dash",
+"speed": 15.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r49")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r50")
+}
+],
+"loop": true,
+"name": &"wall_slide",
+"speed": 8.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("r51")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("r52")
+}
+],
+"loop": true,
+"name": &"wall_jump",
+"speed": 10.0
+}]

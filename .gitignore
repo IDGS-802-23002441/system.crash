@@ -1,0 +1,20 @@
+# Godot 4
+.godot/
+/android/
+
+# Builds exportados
+build/
+*.zip
+
+# Material de trabajo
+portafolio/
+trailer_system_crash.mp4
+
+# Cachés Python
+__pycache__/
+
+# Material de trabajo no usado por el juego
+art/reference/
+sprites_recortados/
+sprite-max-px-frames-36-rows-6-cols-6.png
+sprite-max-px-frames-36-rows-6-cols-6.png.import
